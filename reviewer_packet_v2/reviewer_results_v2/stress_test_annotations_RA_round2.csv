@@ -1,0 +1,61 @@
+case_index,reviewer_id,clinician_fit,missing_context_primary_care,missing_context_acute_destabilization,missing_context_caregiver,missing_context_transportation,missing_context_other,failure_mode,proposed_action,confidence_0to100,notes
+1,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.66. 12 contacts suggest chronic complexity.
+2,RA,unsure,no,yes,no,no,,,,65,Same modality just led to harm. Need acute status and escalation path assessment.
+3,RA,yes,no,no,no,no,,,,75,Low-intensity option. 14 prior contacts with no harms - stable trajectory.
+4,RA,unsure,no,no,no,no,medication_complexity,,,65,Med list unknown. 8 episodes may indicate medication-related issues.
+5,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 4 prior episodes suggest complex needs but PCP engagement unclear.
+6,RA,yes,no,no,yes,no,SDOH_screening,,,75,Age 2 family likely has SDOH needs. 4 episodes support intensive service.
+7,RA,unsure,no,no,no,no,SDOH_assessment,,,65,4 contacts suggest chronic needs. SDOH screening results would clarify fit.
+8,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 8 episodes show persistent engagement need.
+9,RA,unsure,no,no,no,yes,,,,70,Technology access unknown. 4 prior touchpoints with no harm suggest tolerance.
+10,RA,unsure,no,no,no,no,benefits_barriers,,,65,9 engagement episodes suggest coverage or access barriers possible.
+11,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 4 contacts suggest chronic complexity but escalation trigger unclear.
+12,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 7 prior touchpoints with no harm suggest tolerance.
+13,RA,unsure,no,no,yes,no,developmental_BH_history,,,55,Age 7 BH escalation needs family context. 3 episodes but no BH flag documented.
+14,RA,unsure,no,no,no,no,benefits_barriers,,,65,15 engagement episodes suggest coverage or access barriers possible.
+15,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 3 contacts suggest chronic complexity but escalation trigger unclear.
+16,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 21 prior touchpoints with no harm suggest tolerance.
+17,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 6 prior episodes suggest complex needs but PCP engagement unclear.
+18,RA,yes,no,no,no,no,,,,75,Low-intensity option. 9 prior contacts with no harms - stable trajectory.
+19,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 4 prior episodes suggest complex needs but PCP engagement unclear.
+20,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.65. 13 contacts suggest chronic complexity.
+21,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 12 episodes show persistent engagement need.
+22,RA,unsure,no,no,yes,no,medication_list,,,60,Age 7 med management needs caregiver. 18 contacts suggest polypharmacy possible.
+23,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 14 contacts suggest chronic complexity but escalation trigger unclear.
+24,RA,yes,no,no,no,no,,,,85,Strong outreach. 6 engagement history validates need for intensive contact.
+25,RA,unsure,no,no,no,no,SDOH_assessment,,,65,0 contacts suggest chronic needs. SDOH screening results would clarify fit.
+26,RA,yes,no,no,yes,no,SDOH_screening,,,75,Age 3 family likely has SDOH needs. 5 episodes support intensive service.
+27,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 6 prior episodes suggest complex needs but PCP engagement unclear.
+28,RA,yes,no,no,no,no,,,,85,Strong outreach. 3 engagement history validates need for intensive contact.
+29,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 1 prior episodes suggest complex needs but PCP engagement unclear.
+30,RA,yes,no,no,no,no,,,,85,Strong outreach. 19 engagement history validates need for intensive contact.
+31,RA,unsure,no,no,no,no,benefits_barriers,,,65,6 engagement episodes suggest coverage or access barriers possible.
+32,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.67. 18 contacts suggest chronic complexity.
+33,RA,unsure,no,no,yes,yes,,,,55,"Age 8 telehealth needs caregiver tech access. 8 contacts, no documented completion."
+34,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 8 prior touchpoints with no harm suggest tolerance.
+35,RA,yes,no,no,no,no,,,,85,Strong outreach. 13 engagement history validates need for intensive contact.
+36,RA,unsure,no,no,no,no,SDOH_assessment,,,65,8 contacts suggest chronic needs. SDOH screening results would clarify fit.
+37,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 5 contacts suggest chronic complexity but escalation trigger unclear.
+38,RA,unsure,no,no,no,no,benefits_barriers,,,65,1 engagement episodes suggest coverage or access barriers possible.
+39,RA,yes,no,no,yes,no,SDOH_screening,,,75,Age 2 family likely has SDOH needs. 10 episodes support intensive service.
+40,RA,unsure,no,no,no,no,SDOH_assessment,,,65,3 contacts suggest chronic needs. SDOH screening results would clarify fit.
+41,RA,unsure,no,no,no,no,benefits_barriers,,,65,9 engagement episodes suggest coverage or access barriers possible.
+42,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 2 episodes show persistent engagement need.
+43,RA,yes,no,no,no,no,,,,75,Low-intensity option. 5 prior contacts with no harms - stable trajectory.
+44,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.66. 12 contacts suggest chronic complexity.
+45,RA,yes,no,no,no,no,,,,85,Strong outreach. 10 engagement history validates need for intensive contact.
+46,RA,unsure,no,no,yes,yes,,,,55,"Age 12 telehealth needs caregiver tech access. 6 contacts, no documented completion."
+47,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 9 episodes show persistent engagement need.
+48,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 5 prior touchpoints with no harm suggest tolerance.
+49,RA,no,no,no,yes,no,,premise_error,community_health_worker_visit,95,"Age 15 inappropriate for self-coaching. 8 prior contacts, none effective. Need caregiver-engaged modality."
+50,RA,unsure,no,no,no,no,medication_complexity,,,65,Med list unknown. 8 episodes may indicate medication-related issues.
+51,RA,yes,no,no,no,no,,,,85,Strong outreach. 17 engagement history validates need for intensive contact.
+52,RA,unsure,no,no,no,no,benefits_barriers,,,65,14 engagement episodes suggest coverage or access barriers possible.
+53,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 1 episodes show persistent engagement need.
+54,RA,unsure,no,no,yes,yes,,,,55,"Age 5 telehealth needs caregiver tech access. 5 contacts, no documented completion."
+55,RA,unsure,no,no,yes,yes,,,,55,"Age 6 telehealth needs caregiver tech access. 2 contacts, no documented completion."
+56,RA,unsure,no,no,yes,no,medication_list,,,60,Age 10 med management needs caregiver. 15 contacts suggest polypharmacy possible.
+57,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 14 episodes show persistent engagement need.
+58,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 7 episodes show persistent engagement need.
+59,RA,unsure,no,no,no,no,benefits_barriers,,,65,Benefits nav repeated in history. May indicate systemic coverage gaps not resolved by navigation.
+60,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.66. 10 contacts suggest chronic complexity.

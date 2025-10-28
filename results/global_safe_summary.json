@@ -1,0 +1,10 @@
+{
+  "episodes": 250000,
+  "safe_episodes": 223832,
+  "unsafe_episodes": 26168,
+  "safe_rate": 0.895328,
+  "safe_harm_rate": 0.012089424211015404,
+  "unsafe_harm_rate": 0.07000917150718435,
+  "mean_pred_safe": 0.011075754880234037,
+  "mean_pred_unsafe": 0.07875546019489636
+}

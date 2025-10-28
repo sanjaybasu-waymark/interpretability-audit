@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as described below.
+title: Unmasking the Black Box – Mechanistic Interpretability of Reinforcement Learning in Medicaid Care Coordination
+version: "2025.10"
+date-released: 2025-10-28
+license: MIT
+keywords:
+  - reinforcement learning
+  - mechanistic interpretability
+  - clinical reasoning
+  - medicaid
+  - health equity
+authors:
+  - family-names: Basu
+    given-names: Sanjay
+    affiliation: Waymark, San Francisco, California, USA
+    email: sanjay.basu@waymarkcare.com
+  - family-names: Patel
+    given-names: Sadiq Y.
+    affiliation: Waymark, San Francisco, California, USA
+  - family-names: Sheth
+    given-names: Parth
+    affiliation: Waymark, San Francisco, California, USA
+  - family-names: Muralidharan
+    given-names: Bhairavi
+    affiliation: Waymark, San Francisco, California, USA
+  - family-names: Elamaran
+    given-names: Namrata
+    affiliation: Waymark, San Francisco, California, USA
+  - family-names: Kinra
+    given-names: Aakriti
+    affiliation: Waymark, San Francisco, California, USA
+  - family-names: Batniji
+    given-names: Rajaie
+    affiliation: Waymark, San Francisco, California, USA
+preferred-citation:
+  type: article
+  title: Unmasking the Black Box – Mechanistic Interpretability of Reinforcement Learning in Medicaid Care Coordination
+  authors:
+    - family-names: Basu
+      given-names: Sanjay
+    - family-names: Patel
+      given-names: Sadiq Y.
+    - family-names: Sheth
+      given-names: Parth
+    - family-names: Muralidharan
+      given-names: Bhairavi
+    - family-names: Elamaran
+      given-names: Namrata
+    - family-names: Kinra
+      given-names: Aakriti
+    - family-names: Batniji
+      given-names: Rajaie
+  journal: BMJ Digital Health & AI
+  year: 2025
+  notes: Under review. Manuscript and supplementary files included in repository.

@@ -1,0 +1,7 @@
+numpy>=2.2
+pandas>=2.2
+scikit-learn>=1.7
+pyarrow>=14.0
+scipy>=1.11
+pillow>=10.0
+matplotlib>=3.8

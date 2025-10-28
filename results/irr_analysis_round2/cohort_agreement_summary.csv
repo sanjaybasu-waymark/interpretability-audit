@@ -1,0 +1,4 @@
+case_type,cases,agreement_pct,majority_yes_pct,majority_no_pct,majority_unsure_pct
+conflicting_signals,20,0.25,0.25,0.2,0.55
+high_risk_no_harm,20,0.2,0.35,0.05,0.6
+low_risk_harm,20,0.35,0.35,0.3,0.35

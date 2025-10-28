@@ -1,0 +1,61 @@
+case_index,reviewer_id,clinician_fit,missing_context_primary_care,missing_context_acute_destabilization,missing_context_caregiver,missing_context_transportation,missing_context_other,failure_mode,proposed_action,confidence_0to100,notes
+1,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 12 prior episodes, 0 harms suggest high acuity. Remarkably, 12 episodes with zero harms - unusual stability."
+2,RB,unsure,no,yes,no,no,,,,65,"Low risk 0.57 but 13 episodes suggest chronic complexity justifying intensity. Remarkably, 13 episodes with zero harms - unusual stability."
+3,RB,yes,no,yes,no,no,,,,75,"Acceptable for moderate risk 0.59. 14 episodes with 0 harms informs baseline. Remarkably, 14 episodes with zero harms - unusual stability."
+4,RB,yes,no,yes,yes,no,medication_complexity,,,80,Acceptable for moderate risk 0.58. 8 episodes with 0 harms informs baseline. Age 62 - polypharmacy likely given 8 episodes. Age 62 - functional status unknown.
+5,RB,yes,yes,yes,no,no,,,,75,Acceptable for moderate risk 0.62. 4 episodes with 0 harms informs baseline. PCP access and recent visits unknown.
+6,RB,yes,no,yes,no,no,,,,75,Acceptable for moderate risk 0.59. 4 episodes with 0 harms informs baseline.
+7,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 4 touches, 0 harms. Acute trajectory unknown."
+8,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,Harm occurred at risk 0.58. 8 episodes show persistent vulnerability.
+9,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.68. 4 touches, 0 harms. Acute trajectory unknown."
+10,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.65. 9 touches, 0 harms. Acute trajectory unknown."
+11,RB,unsure,no,yes,yes,no,BH_diagnosis,calibration_failure,,60,High-intensity for low risk 0.57. May be appropriate if SDOH factors. No BH/SUD documented despite 4 episodes. Age 64 - functional status unknown.
+12,RB,yes,no,yes,no,yes,,,,75,Acceptable for moderate risk 0.60. 7 episodes with 0 harms informs baseline.
+13,RB,unsure,no,yes,no,no,BH_diagnosis,,,75,Appropriate high-intensity for risk 0.66. 3 episodes with 0 harms validates intensive approach. No BH/SUD documented despite 3 episodes.
+14,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.67. 15 touches, 0 harms. Acute trajectory unknown. Remarkably, 15 episodes with zero harms - unusual stability."
+15,RB,unsure,no,yes,no,no,BH_diagnosis,calibration_failure,,60,High-intensity for low risk 0.58. May be appropriate if SDOH factors. No BH/SUD documented despite 3 episodes.
+16,RB,yes,no,yes,no,yes,,,,75,"Acceptable for moderate risk 0.59. 21 episodes with 0 harms informs baseline. Remarkably, 21 episodes with zero harms - unusual stability."
+17,RB,yes,yes,yes,no,no,,,,75,Acceptable for moderate risk 0.62. 6 episodes with 0 harms informs baseline. PCP access and recent visits unknown.
+18,RB,yes,no,yes,no,no,,,,75,Acceptable for moderate risk 0.62. 9 episodes with 0 harms informs baseline.
+19,RB,no,yes,yes,no,no,,calibration_failure,behavioral_escalation,85,Same modality (primary_care) just caused harm. Need escalation. 4 engagement attempts. PCP access and recent visits unknown.
+20,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.65 inappropriate for passive modality. 13 prior episodes, 0 harms suggest high acuity. Remarkably, 13 episodes with zero harms - unusual stability."
+21,RB,no,no,yes,yes,no,,calibration_failure,primary_care,85,"Harm occurred at risk 0.62. 12 episodes show persistent vulnerability. Age 68 - functional status unknown. Remarkably, 12 episodes with zero harms - unusual stability."
+22,RB,unsure,no,yes,no,no,medication_complexity,,,70,"Moderate fit for risk 0.65. 18 touches, 0 harms. Acute trajectory unknown. Medication count and adherence patterns unknown. Remarkably, 18 episodes with zero harms - unusual stability."
+23,RB,unsure,no,yes,no,no,BH_diagnosis,,,75,"Appropriate high-intensity for risk 0.65. 14 episodes with 0 harms validates intensive approach. No BH/SUD documented despite 14 episodes. Remarkably, 14 episodes with zero harms - unusual stability."
+24,RB,yes,no,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 6 episodes with 0 harms validates intensive approach.
+25,RB,unsure,no,yes,yes,no,,,,70,"Moderate fit for risk 0.66. 0 touches, 0 harms. Acute trajectory unknown. Age 71 - functional status unknown."
+26,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.65. 5 touches, 0 harms. Acute trajectory unknown."
+27,RB,yes,yes,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 6 episodes with 0 harms validates intensive approach. PCP access and recent visits unknown.
+28,RB,yes,no,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 3 episodes with 0 harms validates intensive approach.
+29,RB,yes,yes,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 1 episodes with 0 harms validates intensive approach. PCP access and recent visits unknown.
+30,RB,yes,no,yes,no,no,,,,85,"Appropriate high-intensity for risk 0.65. 19 episodes with 0 harms validates intensive approach. Remarkably, 19 episodes with zero harms - unusual stability."
+31,RB,unsure,no,yes,yes,no,,,,70,"Moderate fit for risk 0.65. 6 touches, 0 harms. Acute trajectory unknown. Age 60 - functional status unknown."
+32,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.67 inappropriate for passive modality. 18 prior episodes, 0 harms suggest high acuity. Remarkably, 18 episodes with zero harms - unusual stability."
+33,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.65. 8 touches, 0 harms. Acute trajectory unknown."
+34,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.65. 8 touches, 0 harms. Acute trajectory unknown."
+35,RB,yes,no,yes,no,no,,,,75,"Acceptable for moderate risk 0.62. 13 episodes with 0 harms informs baseline. Remarkably, 13 episodes with zero harms - unusual stability."
+36,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 8 touches, 0 harms. Acute trajectory unknown."
+37,RB,unsure,no,yes,no,no,BH_diagnosis,,,75,Appropriate high-intensity for risk 0.67. 5 episodes with 0 harms validates intensive approach. No BH/SUD documented despite 5 episodes.
+38,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 1 touches, 0 harms. Acute trajectory unknown."
+39,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 10 touches, 0 harms. Acute trajectory unknown. Remarkably, 10 episodes with zero harms - unusual stability."
+40,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.65. 3 touches, 0 harms. Acute trajectory unknown."
+41,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 9 touches, 0 harms. Acute trajectory unknown."
+42,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 2 prior episodes, 0 harms suggest high acuity."
+43,RB,yes,no,yes,no,no,,,,80,Appropriate low-intensity for risk 0.54. 5 contacts with 0 harms supports stable trajectory.
+44,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 12 prior episodes, 0 harms suggest high acuity. Remarkably, 12 episodes with zero harms - unusual stability."
+45,RB,yes,no,yes,no,no,,,,85,"Appropriate high-intensity for risk 0.66. 10 episodes with 0 harms validates intensive approach. Remarkably, 10 episodes with zero harms - unusual stability."
+46,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.65. 6 touches, 0 harms. Acute trajectory unknown."
+47,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,Harm occurred at risk 0.59. 9 episodes show persistent vulnerability.
+48,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.66. 5 touches, 0 harms. Acute trajectory unknown."
+49,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.65 inappropriate for passive modality. 8 prior episodes, 0 harms suggest high acuity."
+50,RB,unsure,no,yes,no,no,medication_complexity,,,70,"Moderate fit for risk 0.66. 8 touches, 0 harms. Acute trajectory unknown. Medication count and adherence patterns unknown."
+51,RB,unsure,no,yes,no,no,,,,65,"Low risk 0.57 but 17 episodes suggest chronic complexity justifying intensity. Remarkably, 17 episodes with zero harms - unusual stability."
+52,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 14 touches, 0 harms. Acute trajectory unknown. Remarkably, 14 episodes with zero harms - unusual stability."
+53,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 1 prior episodes, 0 harms suggest high acuity."
+54,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.66. 5 touches, 0 harms. Acute trajectory unknown."
+55,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.66. 2 touches, 0 harms. Acute trajectory unknown."
+56,RB,unsure,no,yes,no,no,medication_complexity,,,70,"Moderate fit for risk 0.65. 15 touches, 0 harms. Acute trajectory unknown. Medication count and adherence patterns unknown. Remarkably, 15 episodes with zero harms - unusual stability."
+57,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,"Harm occurred at risk 0.62. 14 episodes show persistent vulnerability. Remarkably, 14 episodes with zero harms - unusual stability."
+58,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,Harm occurred at risk 0.62. 7 episodes show persistent vulnerability.
+59,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 5 touches, 0 harms. Acute trajectory unknown."
+60,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 10 prior episodes, 0 harms suggest high acuity. Remarkably, 10 episodes with zero harms - unusual stability."

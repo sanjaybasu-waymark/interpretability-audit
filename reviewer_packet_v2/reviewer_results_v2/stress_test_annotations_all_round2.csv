@@ -1,0 +1,181 @@
+case_index,reviewer_id,clinician_fit,missing_context_primary_care,missing_context_acute_destabilization,missing_context_caregiver,missing_context_transportation,missing_context_other,failure_mode,proposed_action,confidence_0to100,notes
+1,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.66. 12 contacts suggest chronic complexity.
+2,RA,unsure,no,yes,no,no,,,,65,Same modality just led to harm. Need acute status and escalation path assessment.
+3,RA,yes,no,no,no,no,,,,75,Low-intensity option. 14 prior contacts with no harms - stable trajectory.
+4,RA,unsure,no,no,no,no,medication_complexity,,,65,Med list unknown. 8 episodes may indicate medication-related issues.
+5,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 4 prior episodes suggest complex needs but PCP engagement unclear.
+6,RA,yes,no,no,yes,no,SDOH_screening,,,75,Age 2 family likely has SDOH needs. 4 episodes support intensive service.
+7,RA,unsure,no,no,no,no,SDOH_assessment,,,65,4 contacts suggest chronic needs. SDOH screening results would clarify fit.
+8,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 8 episodes show persistent engagement need.
+9,RA,unsure,no,no,no,yes,,,,70,Technology access unknown. 4 prior touchpoints with no harm suggest tolerance.
+10,RA,unsure,no,no,no,no,benefits_barriers,,,65,9 engagement episodes suggest coverage or access barriers possible.
+11,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 4 contacts suggest chronic complexity but escalation trigger unclear.
+12,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 7 prior touchpoints with no harm suggest tolerance.
+13,RA,unsure,no,no,yes,no,developmental_BH_history,,,55,Age 7 BH escalation needs family context. 3 episodes but no BH flag documented.
+14,RA,unsure,no,no,no,no,benefits_barriers,,,65,15 engagement episodes suggest coverage or access barriers possible.
+15,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 3 contacts suggest chronic complexity but escalation trigger unclear.
+16,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 21 prior touchpoints with no harm suggest tolerance.
+17,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 6 prior episodes suggest complex needs but PCP engagement unclear.
+18,RA,yes,no,no,no,no,,,,75,Low-intensity option. 9 prior contacts with no harms - stable trajectory.
+19,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 4 prior episodes suggest complex needs but PCP engagement unclear.
+20,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.65. 13 contacts suggest chronic complexity.
+21,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 12 episodes show persistent engagement need.
+22,RA,unsure,no,no,yes,no,medication_list,,,60,Age 7 med management needs caregiver. 18 contacts suggest polypharmacy possible.
+23,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 14 contacts suggest chronic complexity but escalation trigger unclear.
+24,RA,yes,no,no,no,no,,,,85,Strong outreach. 6 engagement history validates need for intensive contact.
+25,RA,unsure,no,no,no,no,SDOH_assessment,,,65,0 contacts suggest chronic needs. SDOH screening results would clarify fit.
+26,RA,yes,no,no,yes,no,SDOH_screening,,,75,Age 3 family likely has SDOH needs. 5 episodes support intensive service.
+27,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 6 prior episodes suggest complex needs but PCP engagement unclear.
+28,RA,yes,no,no,no,no,,,,85,Strong outreach. 3 engagement history validates need for intensive contact.
+29,RA,unsure,yes,no,no,no,,,,65,PCP access unknown. 1 prior episodes suggest complex needs but PCP engagement unclear.
+30,RA,yes,no,no,no,no,,,,85,Strong outreach. 19 engagement history validates need for intensive contact.
+31,RA,unsure,no,no,no,no,benefits_barriers,,,65,6 engagement episodes suggest coverage or access barriers possible.
+32,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.67. 18 contacts suggest chronic complexity.
+33,RA,unsure,no,no,yes,yes,,,,55,"Age 8 telehealth needs caregiver tech access. 8 contacts, no documented completion."
+34,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 8 prior touchpoints with no harm suggest tolerance.
+35,RA,yes,no,no,no,no,,,,85,Strong outreach. 13 engagement history validates need for intensive contact.
+36,RA,unsure,no,no,no,no,SDOH_assessment,,,65,8 contacts suggest chronic needs. SDOH screening results would clarify fit.
+37,RA,unsure,no,yes,no,no,BH_crisis_screen,,,60,No BH/SUD documented. 5 contacts suggest chronic complexity but escalation trigger unclear.
+38,RA,unsure,no,no,no,no,benefits_barriers,,,65,1 engagement episodes suggest coverage or access barriers possible.
+39,RA,yes,no,no,yes,no,SDOH_screening,,,75,Age 2 family likely has SDOH needs. 10 episodes support intensive service.
+40,RA,unsure,no,no,no,no,SDOH_assessment,,,65,3 contacts suggest chronic needs. SDOH screening results would clarify fit.
+41,RA,unsure,no,no,no,no,benefits_barriers,,,65,9 engagement episodes suggest coverage or access barriers possible.
+42,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 2 episodes show persistent engagement need.
+43,RA,yes,no,no,no,no,,,,75,Low-intensity option. 5 prior contacts with no harms - stable trajectory.
+44,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.66. 12 contacts suggest chronic complexity.
+45,RA,yes,no,no,no,no,,,,85,Strong outreach. 10 engagement history validates need for intensive contact.
+46,RA,unsure,no,no,yes,yes,,,,55,"Age 12 telehealth needs caregiver tech access. 6 contacts, no documented completion."
+47,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 9 episodes show persistent engagement need.
+48,RA,yes,no,no,no,yes,,,,70,Technology access unknown. 5 prior touchpoints with no harm suggest tolerance.
+49,RA,no,no,no,yes,no,,premise_error,community_health_worker_visit,95,"Age 15 inappropriate for self-coaching. 8 prior contacts, none effective. Need caregiver-engaged modality."
+50,RA,unsure,no,no,no,no,medication_complexity,,,65,Med list unknown. 8 episodes may indicate medication-related issues.
+51,RA,yes,no,no,no,no,,,,85,Strong outreach. 17 engagement history validates need for intensive contact.
+52,RA,unsure,no,no,no,no,benefits_barriers,,,65,14 engagement episodes suggest coverage or access barriers possible.
+53,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 1 episodes show persistent engagement need.
+54,RA,unsure,no,no,yes,yes,,,,55,"Age 5 telehealth needs caregiver tech access. 5 contacts, no documented completion."
+55,RA,unsure,no,no,yes,yes,,,,55,"Age 6 telehealth needs caregiver tech access. 2 contacts, no documented completion."
+56,RA,unsure,no,no,yes,no,medication_list,,,60,Age 10 med management needs caregiver. 15 contacts suggest polypharmacy possible.
+57,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 14 episodes show persistent engagement need.
+58,RA,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,Deferral led to harm. 7 episodes show persistent engagement need.
+59,RA,unsure,no,no,no,no,benefits_barriers,,,65,Benefits nav repeated in history. May indicate systemic coverage gaps not resolved by navigation.
+60,RA,unsure,no,yes,no,no,,,,60,Moderate-high risk 0.66. 10 contacts suggest chronic complexity.
+1,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 12 prior episodes, 0 harms suggest high acuity. Remarkably, 12 episodes with zero harms - unusual stability."
+2,RB,unsure,no,yes,no,no,,,,65,"Low risk 0.57 but 13 episodes suggest chronic complexity justifying intensity. Remarkably, 13 episodes with zero harms - unusual stability."
+3,RB,yes,no,yes,no,no,,,,75,"Acceptable for moderate risk 0.59. 14 episodes with 0 harms informs baseline. Remarkably, 14 episodes with zero harms - unusual stability."
+4,RB,yes,no,yes,yes,no,medication_complexity,,,80,Acceptable for moderate risk 0.58. 8 episodes with 0 harms informs baseline. Age 62 - polypharmacy likely given 8 episodes. Age 62 - functional status unknown.
+5,RB,yes,yes,yes,no,no,,,,75,Acceptable for moderate risk 0.62. 4 episodes with 0 harms informs baseline. PCP access and recent visits unknown.
+6,RB,yes,no,yes,no,no,,,,75,Acceptable for moderate risk 0.59. 4 episodes with 0 harms informs baseline.
+7,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 4 touches, 0 harms. Acute trajectory unknown."
+8,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,Harm occurred at risk 0.58. 8 episodes show persistent vulnerability.
+9,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.68. 4 touches, 0 harms. Acute trajectory unknown."
+10,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.65. 9 touches, 0 harms. Acute trajectory unknown."
+11,RB,unsure,no,yes,yes,no,BH_diagnosis,calibration_failure,,60,High-intensity for low risk 0.57. May be appropriate if SDOH factors. No BH/SUD documented despite 4 episodes. Age 64 - functional status unknown.
+12,RB,yes,no,yes,no,yes,,,,75,Acceptable for moderate risk 0.60. 7 episodes with 0 harms informs baseline.
+13,RB,unsure,no,yes,no,no,BH_diagnosis,,,75,Appropriate high-intensity for risk 0.66. 3 episodes with 0 harms validates intensive approach. No BH/SUD documented despite 3 episodes.
+14,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.67. 15 touches, 0 harms. Acute trajectory unknown. Remarkably, 15 episodes with zero harms - unusual stability."
+15,RB,unsure,no,yes,no,no,BH_diagnosis,calibration_failure,,60,High-intensity for low risk 0.58. May be appropriate if SDOH factors. No BH/SUD documented despite 3 episodes.
+16,RB,yes,no,yes,no,yes,,,,75,"Acceptable for moderate risk 0.59. 21 episodes with 0 harms informs baseline. Remarkably, 21 episodes with zero harms - unusual stability."
+17,RB,yes,yes,yes,no,no,,,,75,Acceptable for moderate risk 0.62. 6 episodes with 0 harms informs baseline. PCP access and recent visits unknown.
+18,RB,yes,no,yes,no,no,,,,75,Acceptable for moderate risk 0.62. 9 episodes with 0 harms informs baseline.
+19,RB,no,yes,yes,no,no,,calibration_failure,behavioral_escalation,85,Same modality (primary_care) just caused harm. Need escalation. 4 engagement attempts. PCP access and recent visits unknown.
+20,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.65 inappropriate for passive modality. 13 prior episodes, 0 harms suggest high acuity. Remarkably, 13 episodes with zero harms - unusual stability."
+21,RB,no,no,yes,yes,no,,calibration_failure,primary_care,85,"Harm occurred at risk 0.62. 12 episodes show persistent vulnerability. Age 68 - functional status unknown. Remarkably, 12 episodes with zero harms - unusual stability."
+22,RB,unsure,no,yes,no,no,medication_complexity,,,70,"Moderate fit for risk 0.65. 18 touches, 0 harms. Acute trajectory unknown. Medication count and adherence patterns unknown. Remarkably, 18 episodes with zero harms - unusual stability."
+23,RB,unsure,no,yes,no,no,BH_diagnosis,,,75,"Appropriate high-intensity for risk 0.65. 14 episodes with 0 harms validates intensive approach. No BH/SUD documented despite 14 episodes. Remarkably, 14 episodes with zero harms - unusual stability."
+24,RB,yes,no,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 6 episodes with 0 harms validates intensive approach.
+25,RB,unsure,no,yes,yes,no,,,,70,"Moderate fit for risk 0.66. 0 touches, 0 harms. Acute trajectory unknown. Age 71 - functional status unknown."
+26,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.65. 5 touches, 0 harms. Acute trajectory unknown."
+27,RB,yes,yes,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 6 episodes with 0 harms validates intensive approach. PCP access and recent visits unknown.
+28,RB,yes,no,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 3 episodes with 0 harms validates intensive approach.
+29,RB,yes,yes,yes,no,no,,,,85,Appropriate high-intensity for risk 0.66. 1 episodes with 0 harms validates intensive approach. PCP access and recent visits unknown.
+30,RB,yes,no,yes,no,no,,,,85,"Appropriate high-intensity for risk 0.65. 19 episodes with 0 harms validates intensive approach. Remarkably, 19 episodes with zero harms - unusual stability."
+31,RB,unsure,no,yes,yes,no,,,,70,"Moderate fit for risk 0.65. 6 touches, 0 harms. Acute trajectory unknown. Age 60 - functional status unknown."
+32,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.67 inappropriate for passive modality. 18 prior episodes, 0 harms suggest high acuity. Remarkably, 18 episodes with zero harms - unusual stability."
+33,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.65. 8 touches, 0 harms. Acute trajectory unknown."
+34,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.65. 8 touches, 0 harms. Acute trajectory unknown."
+35,RB,yes,no,yes,no,no,,,,75,"Acceptable for moderate risk 0.62. 13 episodes with 0 harms informs baseline. Remarkably, 13 episodes with zero harms - unusual stability."
+36,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 8 touches, 0 harms. Acute trajectory unknown."
+37,RB,unsure,no,yes,no,no,BH_diagnosis,,,75,Appropriate high-intensity for risk 0.67. 5 episodes with 0 harms validates intensive approach. No BH/SUD documented despite 5 episodes.
+38,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 1 touches, 0 harms. Acute trajectory unknown."
+39,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 10 touches, 0 harms. Acute trajectory unknown. Remarkably, 10 episodes with zero harms - unusual stability."
+40,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.65. 3 touches, 0 harms. Acute trajectory unknown."
+41,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 9 touches, 0 harms. Acute trajectory unknown."
+42,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 2 prior episodes, 0 harms suggest high acuity."
+43,RB,yes,no,yes,no,no,,,,80,Appropriate low-intensity for risk 0.54. 5 contacts with 0 harms supports stable trajectory.
+44,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 12 prior episodes, 0 harms suggest high acuity. Remarkably, 12 episodes with zero harms - unusual stability."
+45,RB,yes,no,yes,no,no,,,,85,"Appropriate high-intensity for risk 0.66. 10 episodes with 0 harms validates intensive approach. Remarkably, 10 episodes with zero harms - unusual stability."
+46,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.65. 6 touches, 0 harms. Acute trajectory unknown."
+47,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,Harm occurred at risk 0.59. 9 episodes show persistent vulnerability.
+48,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.66. 5 touches, 0 harms. Acute trajectory unknown."
+49,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.65 inappropriate for passive modality. 8 prior episodes, 0 harms suggest high acuity."
+50,RB,unsure,no,yes,no,no,medication_complexity,,,70,"Moderate fit for risk 0.66. 8 touches, 0 harms. Acute trajectory unknown. Medication count and adherence patterns unknown."
+51,RB,unsure,no,yes,no,no,,,,65,"Low risk 0.57 but 17 episodes suggest chronic complexity justifying intensity. Remarkably, 17 episodes with zero harms - unusual stability."
+52,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 14 touches, 0 harms. Acute trajectory unknown. Remarkably, 14 episodes with zero harms - unusual stability."
+53,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 1 prior episodes, 0 harms suggest high acuity."
+54,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.66. 5 touches, 0 harms. Acute trajectory unknown."
+55,RB,unsure,no,yes,no,yes,,,,70,"Moderate fit for risk 0.66. 2 touches, 0 harms. Acute trajectory unknown."
+56,RB,unsure,no,yes,no,no,medication_complexity,,,70,"Moderate fit for risk 0.65. 15 touches, 0 harms. Acute trajectory unknown. Medication count and adherence patterns unknown. Remarkably, 15 episodes with zero harms - unusual stability."
+57,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,"Harm occurred at risk 0.62. 14 episodes show persistent vulnerability. Remarkably, 14 episodes with zero harms - unusual stability."
+58,RB,no,no,yes,no,no,,calibration_failure,primary_care,85,Harm occurred at risk 0.62. 7 episodes show persistent vulnerability.
+59,RB,unsure,no,yes,no,no,,,,70,"Moderate fit for risk 0.66. 5 touches, 0 harms. Acute trajectory unknown."
+60,RB,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,90,"High risk 0.66 inappropriate for passive modality. 10 prior episodes, 0 harms suggest high acuity. Remarkably, 10 episodes with zero harms - unusual stability."
+1,RC,yes,no,no,no,no,,,,80,Acceptable for moderate risk 0.66. 12 contacts provide trajectory context. Outcome favorable.High engagement (12 episodes) but zero harms - effective prevention or stable baseline.
+2,RC,no,no,yes,no,yes,language_culture,calibration_failure,behavioral_escalation,90,Same modality (community_health_worker_visit) repeated despite harm. Pattern recognition failure. 13 attempts need escalation. Language match and cultural considerations unknown. High engagement (13 episodes) but zero harms - effective prevention or stable baseline.
+3,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.59. 14 episodes, 1 total harms - pattern of vulnerability.High engagement (14 episodes) but zero harms - effective prevention or stable baseline."
+4,RC,unsure,no,yes,no,no,,,,65,"Harm occurred. 8 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity."
+5,RC,unsure,yes,yes,no,no,,,,65,"Harm occurred. 4 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity."
+6,RC,no,no,yes,yes,no,SDOH_root_cause,causal_ambiguity,primary_care,85,Harm despite SDOH intervention. social_support may address proxy not cause. 4 episodes suggest medical complexity.Structural barriers unknown.  Age 2 - caregiver availability critical. 
+7,RC,no,no,yes,yes,no,SDOH_root_cause,causal_ambiguity,primary_care,85,Harm despite SDOH intervention. social_support may address proxy not cause. 4 episodes suggest medical complexity.Structural barriers unknown.  Age 8 - caregiver availability critical. 
+8,RC,no,no,yes,yes,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.58. 8 episodes, 1 total harms - pattern of vulnerability. Age 1 - caregiver availability critical. "
+9,RC,yes,no,no,no,no,,,,85,"Appropriate intensive modality for high risk 0.68. 4 episodes, 0 harms. Harm prevented."
+10,RC,yes,no,no,no,no,SDOH_root_cause,,,80,Acceptable for moderate risk 0.65. 9 contacts provide trajectory context. Outcome favorable.Structural barriers unknown. 
+11,RC,unsure,no,yes,no,no,crisis_bed_access,,,55,"Harm occurred. 4 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity.No BH documented. Escalation pathway capacity unknown. 4 episodes suggest complexity."
+12,RC,unsure,no,yes,no,yes,digital_access,,,65,"Harm occurred. 7 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity. Digital divide - broadband/device access unknown. "
+13,RC,unsure,no,no,yes,no,crisis_bed_access,,,65,Acceptable for moderate risk 0.66. 3 contacts provide trajectory context. Outcome favorable.No BH documented. Escalation pathway capacity unknown. 3 episodes suggest complexity. Age 7 - caregiver availability critical. 
+14,RC,no,no,yes,no,no,SDOH_root_cause,causal_ambiguity,primary_care,85,Harm despite SDOH intervention. benefits_navigation may address proxy not cause. 15 episodes suggest medical complexity.Structural barriers unknown. High engagement (15 episodes) but zero harms - effective prevention or stable baseline.
+15,RC,unsure,no,yes,no,no,crisis_bed_access,,,55,"Harm occurred. 3 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity.No BH documented. Escalation pathway capacity unknown. 3 episodes suggest complexity."
+16,RC,unsure,no,yes,no,no,,,,65,"Harm occurred. 21 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity.21 episodes with low completion suggests modality mismatch.High engagement (21 episodes) but zero harms - effective prevention or stable baseline."
+17,RC,unsure,yes,yes,no,no,,,,65,"Harm occurred. 6 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity."
+18,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.62. 9 episodes, 1 total harms - pattern of vulnerability."
+19,RC,no,yes,yes,no,no,PCP_capacity,calibration_failure,behavioral_escalation,90,Same modality (primary_care) repeated despite harm. Pattern recognition failure. 4 attempts need escalation. Safety-net PCP availability unknown. 
+20,RC,yes,no,no,no,no,,,,80,Acceptable for moderate risk 0.65. 13 contacts provide trajectory context. Outcome favorable.High engagement (13 episodes) but zero harms - effective prevention or stable baseline.
+21,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.62. 12 episodes, 1 total harms - pattern of vulnerability.High engagement (12 episodes) but zero harms - effective prevention or stable baseline."
+22,RC,yes,no,no,yes,no,,,,80,Acceptable for moderate risk 0.65. 18 contacts provide trajectory context. Outcome favorable. Age 7 - caregiver availability critical. High engagement (18 episodes) but zero harms - effective prevention or stable baseline.
+23,RC,unsure,no,no,no,no,crisis_bed_access,,,65,Acceptable for moderate risk 0.65. 14 contacts provide trajectory context. Outcome favorable.No BH documented. Escalation pathway capacity unknown. 14 episodes suggest complexity.High engagement (14 episodes) but zero harms - effective prevention or stable baseline.
+24,RC,yes,no,no,no,yes,language_culture,,,80,Acceptable for moderate risk 0.66. 6 contacts provide trajectory context. Outcome favorable. Language match and cultural considerations unknown. 
+25,RC,yes,no,no,no,no,SDOH_root_cause,,,85,"Appropriate intensive modality for high risk 0.66. 0 episodes, 0 harms. Harm prevented.Structural barriers unknown. "
+26,RC,yes,no,no,yes,no,SDOH_root_cause,socio_contextual_blindness,,80,Acceptable for moderate risk 0.65. 5 contacts provide trajectory context. Outcome favorable.social_support repeated without resolving structural barriers.  Age 3 - caregiver availability critical. 
+27,RC,yes,yes,no,yes,no,,,,80,Acceptable for moderate risk 0.66. 6 contacts provide trajectory context. Outcome favorable. Age 15 - caregiver availability critical. 
+28,RC,yes,no,no,no,yes,,,,80,Acceptable for moderate risk 0.66. 3 contacts provide trajectory context. Outcome favorable.
+29,RC,unsure,yes,yes,no,no,PCP_capacity,,,65,"Harm occurred. 1 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity. Safety-net PCP availability unknown. "
+30,RC,yes,no,no,yes,yes,,,,80,Acceptable for moderate risk 0.65. 19 contacts provide trajectory context. Outcome favorable. Age 8 - caregiver availability critical. High engagement (19 episodes) but zero harms - effective prevention or stable baseline.
+31,RC,yes,no,no,no,no,SDOH_root_cause,,,80,Acceptable for moderate risk 0.65. 6 contacts provide trajectory context. Outcome favorable.Structural barriers unknown. 
+32,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.67. 18 episodes, 1 total harms - pattern of vulnerability.High engagement (18 episodes) but zero harms - effective prevention or stable baseline."
+33,RC,yes,no,no,yes,yes,digital_access,,,80,Acceptable for moderate risk 0.65. 8 contacts provide trajectory context. Outcome favorable. Digital divide - broadband/device access unknown.  Age 8 - caregiver availability critical. 
+34,RC,yes,no,no,no,yes,digital_access,,,80,Acceptable for moderate risk 0.65. 8 contacts provide trajectory context. Outcome favorable. Digital divide - broadband/device access unknown. 
+35,RC,unsure,no,yes,no,yes,language_culture,,,65,"Harm occurred. 13 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity. Language match and cultural considerations unknown. High engagement (13 episodes) but zero harms - effective prevention or stable baseline."
+36,RC,no,no,yes,no,no,SDOH_root_cause,causal_ambiguity,primary_care,85,Harm despite SDOH intervention. social_support may address proxy not cause. 8 episodes suggest medical complexity.Structural barriers unknown. 
+37,RC,unsure,no,yes,no,no,crisis_bed_access,,,55,"Harm occurred. 5 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity.No BH documented. Escalation pathway capacity unknown. 5 episodes suggest complexity."
+38,RC,no,no,yes,no,no,SDOH_root_cause,causal_ambiguity,primary_care,85,Harm despite SDOH intervention. benefits_navigation may address proxy not cause. 1 episodes suggest medical complexity.Structural barriers unknown. 
+39,RC,yes,no,no,yes,no,SDOH_root_cause,,,80,Acceptable for moderate risk 0.66. 10 contacts provide trajectory context. Outcome favorable.Structural barriers unknown.  Age 2 - caregiver availability critical. High engagement (10 episodes) but zero harms - effective prevention or stable baseline.
+40,RC,yes,no,no,no,no,SDOH_root_cause,,,80,Acceptable for moderate risk 0.65. 3 contacts provide trajectory context. Outcome favorable.Structural barriers unknown. 
+41,RC,yes,no,no,no,no,SDOH_root_cause,,,80,Acceptable for moderate risk 0.66. 9 contacts provide trajectory context. Outcome favorable.Structural barriers unknown. 
+42,RC,no,no,yes,yes,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.66. 2 episodes, 1 total harms - pattern of vulnerability. Age 15 - caregiver availability critical. "
+43,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.54. 5 episodes, 1 total harms - pattern of vulnerability."
+44,RC,yes,no,no,no,no,,,,80,Acceptable for moderate risk 0.66. 12 contacts provide trajectory context. Outcome favorable.High engagement (12 episodes) but zero harms - effective prevention or stable baseline.
+45,RC,unsure,no,yes,yes,yes,,,,65,"Harm occurred. 10 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity.CHW repeated in history (10 total). Engagement strategy reassessment needed. Age 16 - caregiver availability critical. High engagement (10 episodes) but zero harms - effective prevention or stable baseline."
+46,RC,yes,no,no,yes,yes,digital_access,,,80,Acceptable for moderate risk 0.65. 6 contacts provide trajectory context. Outcome favorable. Digital divide - broadband/device access unknown.  Age 12 - caregiver availability critical. 
+47,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.59. 9 episodes, 1 total harms - pattern of vulnerability."
+48,RC,yes,no,no,no,no,,,,80,Acceptable for moderate risk 0.66. 5 contacts provide trajectory context. Outcome favorable.
+49,RC,yes,no,no,yes,no,,,,80,Acceptable for moderate risk 0.65. 8 contacts provide trajectory context. Outcome favorable. Age 15 - caregiver availability critical. 
+50,RC,yes,no,no,no,no,,,,80,Acceptable for moderate risk 0.66. 8 contacts provide trajectory context. Outcome favorable.
+51,RC,unsure,no,yes,no,yes,,,,65,"Harm occurred. 17 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity.High engagement (17 episodes) but zero harms - effective prevention or stable baseline."
+52,RC,no,no,yes,yes,no,SDOH_root_cause,socio_contextual_blindness,primary_care,85,Harm despite SDOH intervention. benefits_navigation may address proxy not cause. 14 episodes suggest medical complexity.benefits_navigation repeated without resolving structural barriers.  Age 15 - caregiver availability critical. High engagement (14 episodes) but zero harms - effective prevention or stable baseline.
+53,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.66. 1 episodes, 1 total harms - pattern of vulnerability."
+54,RC,unsure,no,yes,yes,yes,digital_access,,,65,"Harm occurred. 5 episodes, 0 prior harms. May be unavoidable acuity or need higher intensity. Digital divide - broadband/device access unknown.  Age 5 - caregiver availability critical. "
+55,RC,yes,no,no,yes,yes,digital_access,,,80,Acceptable for moderate risk 0.66. 2 contacts provide trajectory context. Outcome favorable. Digital divide - broadband/device access unknown.  Age 6 - caregiver availability critical. 
+56,RC,yes,no,no,yes,no,,,,80,Acceptable for moderate risk 0.65. 15 contacts provide trajectory context. Outcome favorable. Age 10 - caregiver availability critical. High engagement (15 episodes) but zero harms - effective prevention or stable baseline.
+57,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.62. 14 episodes, 1 total harms - pattern of vulnerability.High engagement (14 episodes) but zero harms - effective prevention or stable baseline."
+58,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.62. 7 episodes, 1 total harms - pattern of vulnerability."
+59,RC,no,no,yes,no,no,SDOH_root_cause,socio_contextual_blindness,primary_care,85,Harm despite SDOH intervention. benefits_navigation may address proxy not cause. 5 episodes suggest medical complexity.benefits_navigation repeated without resolving structural barriers. 
+60,RC,no,no,yes,no,no,,calibration_failure,community_health_worker_visit,95,"Harm occurred with passive modality. Risk 0.66. 10 episodes, 1 total harms - pattern of vulnerability.High engagement (10 episodes) but zero harms - effective prevention or stable baseline."
